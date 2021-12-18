@@ -8,11 +8,11 @@
 
 ### Активные (открытые) задачи
 
-![none](https://github.com/Space-Discovery/CpaceDiscoveryGame.io/blob/main/screenshoots/issuesOpen.PNG)
+![none](https://github.com/Space-Discovery/CpaceDiscoveryGame.io/blob/main/screenshoots/issues_Open.PNG)
 
 ### Выполненные (закрытые) issue
 
-![none](https://github.com/Space-Discovery/CpaceDiscoveryGame.io/blob/main/screenshoots/issuesClosed.PNG)
+![none](https://github.com/Space-Discovery/CpaceDiscoveryGame.io/blob/main/screenshoots/issues_Closed.PNG)
 
 ## Оценка трудозатрат
 	
