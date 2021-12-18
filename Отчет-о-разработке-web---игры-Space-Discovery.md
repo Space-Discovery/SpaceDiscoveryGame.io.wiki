@@ -1,18 +1,18 @@
 # Деловая игра
 
-## [Kanban - доска](https://github.com/Lamysa/dmitrenko.github.io/projects/2)
+## [Kanban - доска](https://github.com/Space-Discovery/CpaceDiscoveryGame.io/projects/1)
 
-![none](https://github.com/Lamysa/dmitrenko.github.io/blob/main/lab4-6/kanban.jpg)
+![none](https://github.com/Space-Discovery/CpaceDiscoveryGame.io/blob/main/screenshoots/Canban.PNG)
 
-## [Issues - задачи](https://github.com/Lamysa/dmitrenko.github.io/issues)
+## [Issues - задачи](https://github.com/Space-Discovery/CpaceDiscoveryGame.io/issues)
 
 ### Активные (открытые) задачи
 
-![none](https://github.com/Lamysa/dmitrenko.github.io/blob/main/lab4-6/issues-1.jpg)
+![none](https://github.com/Space-Discovery/CpaceDiscoveryGame.io/blob/main/screenshoots/issuesOpen.PNG)
 
 ### Выполненные (закрытые) issue
 
-![none](https://github.com/Lamysa/dmitrenko.github.io/blob/main/lab4-6/issues-2.jpg)
+![none](https://github.com/Space-Discovery/CpaceDiscoveryGame.io/blob/main/screenshoots/issuesClosed.PNG)
 
 ## Оценка трудозатрат
 	
