@@ -1,7 +1,7 @@
-Welcome to the CpaceDiscoveryGame.io wiki!
+# Проект разработки web - игры Space Discovery
 
-# 1ST PART
-## GAY
-## SOME ANOTHER GAY
-## FURRY SHIT
-# 2ND PART
+## [Описание проекта](https://github.com/Space-Discovery/CpaceDiscoveryGame.io/wiki/Описание-проекта)
+
+## [Отчет о разработке web игры Space Discovery](https://github.com/Lamysa/dmitrenko.github.io/edit/main/README.md)
+
+## [IDEF0 диаграммы проекта](https://github.com/Space-Discovery/CpaceDiscoveryGame.io/wiki/IDEF0---диаграммы-проекта)
