@@ -1,8 +1,8 @@
-# IDEF0 - диаграммы проекта
+# Диаграммы проекта
 
 ## IDEF0-диаграмма разработки web - игры
 
-![none](https://github.com/Lamysa/dmitrenko.github.io/blob/main/lab2/1%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5.png)
+![none](https://github.com/Space-Discovery/CpaceDiscoveryGame.io/blob/main/IDEF0/idef0_0.jpg)
 
 ## PDC-диаграмма
 
@@ -12,4 +12,4 @@
 
 **А3** - Team Leader проводит ревью подготовленного набора файлов, разработанного fullstack разработчиком. При выявлении недочетов или необходимости дополнения функционала отправляет работу на доработку. В случае одобрения сливает ветку проекта с web - приложением и закрывает проект
 
-![none](https://github.com/Lamysa/dmitrenko.github.io/blob/main/lab2/2%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5.png)
+![none](https://github.com/Space-Discovery/CpaceDiscoveryGame.io/blob/main/IDEF0/idef0_1.jpg)
