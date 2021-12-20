@@ -2,7 +2,7 @@
 
 ## IDEF0-диаграмма разработки web - игры
 
-![none](https://github.com/Space-Discovery/CpaceDiscoveryGame.io/blob/main/IDEF0/idef0_0.jpg)
+![none](https://github.com/Lamysa/CpaceDiscoveryGame.io/blob/main/IDEF0/idef0.jpg)
 
 ## PDC-диаграмма
 
@@ -14,4 +14,4 @@
 
 **А4** - На основании данных о проекте, полученных в процессе подготовки, разработки и тестировании, формируется отчет о проделанной работе заказчику.
 
-![none](https://github.com/Space-Discovery/CpaceDiscoveryGame.io/blob/main/IDEF0/idef0_1.jpg)
+![none](https://github.com/Lamysa/CpaceDiscoveryGame.io/blob/main/IDEF0/PDC.jpg)
